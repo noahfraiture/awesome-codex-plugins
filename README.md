@@ -49,6 +49,8 @@ It is intentionally simple for now, but designed to become a polished, community
 
 ---
 
+- **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** — MIT-licensed Codex/Claude Agent Skill (`npx skills add IMBAwallet/agent-mcp --skill imba-agent`) and hosted MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
+
 ## Contributing
 
 Contributions are welcome. When adding a plugin, please include:
