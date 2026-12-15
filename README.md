@@ -59,6 +59,8 @@ These are third-party projects. Review the source, permissions and data handling
 
 ---
 
+- **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** — MIT-licensed Codex/Claude Agent Skill (`npx skills add IMBAwallet/agent-mcp --skill imba-agent`) and hosted MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
+
 ## Contributing
 
 Add one row in alphabetical order. Link the name to the project or its documentation, describe what it does in one sentence and include a brief setup note. Mention any sensitive permissions, external data sharing or costs.
