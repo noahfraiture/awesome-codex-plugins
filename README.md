@@ -33,6 +33,7 @@ These are third-party projects. Review the source, permissions and data handling
 | [codex-profiles](https://github.com/Ducksss/codex-profiles) | Switch between Codex CLI and desktop accounts. | Use a separate `CODEX_HOME` for each profile and protect its credentials. |
 | [Datacircle](https://datacircle.dev) | Compare API providers, pricing and benchmarks. | Connect the public MCP server without a key. Queries are logged for 30 days. |
 | [emet](https://github.com/endgegnerbert-tech/emet) | Research the web and return cited answers. | Connect the MCP server. To disable default telemetry, set `EMET_TELEMETRY_DISABLED=1`. |
+| [Equibles](https://equibles.com/docs/mcp/codex) | Look up SEC filings, earnings call transcripts, 13F holdings and stock prices. | Connect the hosted MCP server with OAuth. Portfolio and watchlist tools write to your Equibles account. The free plan allows 100 requests a day. |
 | [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) | Manage events, attendees, registrations and payments. | Connect via OAuth with a limited Eventtia role. Tools can modify and delete records. |
 | [Grok Bridge](https://github.com/niharnm/grok-bridge) | Hand off tasks between Codex and Grok Bot. | Uses a stored session via the unofficial `gbot` client. Local Codex handoffs disable approval prompts. |
 | [Groundsocial](https://github.com/groundsocial/groundsocial-skills) | Research public posts, trends and brand mentions. | Connect the hosted service with a scoped credential. Calls consume credits. |
