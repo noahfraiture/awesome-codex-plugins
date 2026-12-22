@@ -20,6 +20,7 @@ These are third-party projects. Review the source, permissions and data handling
 
 | Plugin | What it does | Setup and permissions |
 | --- | --- | --- |
+| [A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s) | Audit web telemetry code, AI crawler readiness and traffic or revenue analytics via MIT offline skills and a hosted MCP server. | Run offline skills locally (`npx skills add A7s-AI/a7s`) or connect `https://a7s.ai/mcp` via OAuth 2.1 or scoped API key (optional write/spend scopes); remote queries go to a proprietary hosted service (free tier available, no card required; paid plans for payment connectors and higher limits). |
 | [Ada's Achievements for Codex](https://github.com/fatgeek/ada-achievements-codex) | Track local achievements and display badges. | Requires Node.js 22.13+ and three Codex hooks. Progress stays in local SQLite by default. |
 | [Agent Coordinator](https://github.com/alanhoff/agent-coordinator) | Coordinate tasks, recovery and optional specialist agents. | Follow `INSTALL.md` and invoke `$coordinator` with Python 3.11+. |
 | [agenttrace](https://github.com/luoyuctl/agenttrace) | Analyze coding sessions and check for regressions in CI. | Run the CLI locally and review traces for sensitive content before sharing. |
