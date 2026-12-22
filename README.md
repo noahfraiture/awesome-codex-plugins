@@ -50,6 +50,7 @@ These are third-party projects. Review the source, permissions and data handling
 | [Revenue Scout](https://revenuescout.ai/product/agents) | Read saved social leads and their source evidence. | Use the Codex setup guide and scope the API key to the required brands and read permissions. |
 | [RunAPI MCP](https://github.com/runapi-ai/mcp) | Run image, video, audio and language models. | Configure the RunAPI MCP server. Model jobs send inputs to a hosted service. |
 | [SensAI GSC](https://github.com/sensai-academy/sensai-gsc) | Query Google Search Console and export reports. | Run the local MCP server or CLI with read-only Google authorization. |
+| [Seonix](https://github.com/seonix-ai/mcp) | Audit a website, read Search Console data and publish articles. | Sign in to the hosted MCP server. Site data is stored at Seonix, publishing needs the owner's permission and some tools need a paid plan. |
 | [SightRadar Face Recognition Skills](https://github.com/sightradar-hq/sightradar-skills) | Compare faces and search photo collections. | The paid API processes biometric data. Use only consenting participants' photos and confirm costs and deletions. |
 | [Taisly Agent Kit](https://github.com/taisly/agent) | Publish short videos across social platforms. | Connect social accounts through the Taisly MCP server and review posts before publishing. |
 | [Taskhold](https://github.com/gettaskhold/taskhold-plugin) | Share a live task board and answer questions from Codex. | Connect the hosted MCP server with OAuth. A subscription is required after the trial. |
