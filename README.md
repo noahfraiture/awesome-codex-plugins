@@ -51,6 +51,7 @@ These are third-party projects. Review the source, permissions and data handling
 | [RunAPI MCP](https://github.com/runapi-ai/mcp) | Run image, video, audio and language models. | Configure the RunAPI MCP server. Model jobs send inputs to a hosted service. |
 | [SensAI GSC](https://github.com/sensai-academy/sensai-gsc) | Query Google Search Console and export reports. | Run the local MCP server or CLI with read-only Google authorization. |
 | [SightRadar Face Recognition Skills](https://github.com/sightradar-hq/sightradar-skills) | Compare faces and search photo collections. | The paid API processes biometric data. Use only consenting participants' photos and confirm costs and deletions. |
+| [Switchboard](https://github.com/useswitchboard/switchboard) | Put your agent in Telegram and WhatsApp chats. | Works in Codex threads in ChatGPT. Connect the hosted MCP server with OAuth. Messages pass through that server. |
 | [Taisly Agent Kit](https://github.com/taisly/agent) | Publish short videos across social platforms. | Connect social accounts through the Taisly MCP server and review posts before publishing. |
 | [Taskhold](https://github.com/gettaskhold/taskhold-plugin) | Share a live task board and answer questions from Codex. | Connect the hosted MCP server with OAuth. A subscription is required after the trial. |
 | [Tree Ring Memory Framework](https://github.com/TerminallyLazy/Tree-Ring-Memory) | Store, search and consolidate agent memories locally. | Use the Rust CLI with SQLite. Review the optional session hooks before enabling them. |
