@@ -54,6 +54,7 @@ These are third-party projects. Review the source, permissions and data handling
 | [Taisly Agent Kit](https://github.com/taisly/agent) | Publish short videos across social platforms. | Connect social accounts through the Taisly MCP server and review posts before publishing. |
 | [Taskhold](https://github.com/gettaskhold/taskhold-plugin) | Share a live task board and answer questions from Codex. | Connect the hosted MCP server with OAuth. A subscription is required after the trial. |
 | [Tree Ring Memory Framework](https://github.com/TerminallyLazy/Tree-Ring-Memory) | Store, search and consolidate agent memories locally. | Use the Rust CLI with SQLite. Review the optional session hooks before enabling them. |
+| [Xyper Market Agent](https://github.com/Xyper-market/xyper-market-agent) | Discover campaigns, submit social content, and claim eligible rewards on [Xyper Market](https://xyper.market). | Local Node.js/Codex plugin for macOS and Windows; requires an X account session and a Unit Zero wallet with gas funds, and can publish posts and send onchain transactions. |
 | [YYLO](https://github.com/yylo-dev/yylo) | Run coding agents in separate Git worktrees. | The Codex backend defaults to `danger-full-access`. Use an isolated environment. |
 | [zaDojo](https://github.com/zaDojo/seo-geo-mcp) | Audit SEO, track rankings and monitor AI search visibility. | Sign in to the hosted MCP server. Some research and tracking tools use paid credits. |
 
