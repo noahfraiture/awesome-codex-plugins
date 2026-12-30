@@ -54,6 +54,7 @@ These are third-party projects. Review the source, permissions and data handling
 | [Taisly Agent Kit](https://github.com/taisly/agent) | Publish short videos across social platforms. | Connect social accounts through the Taisly MCP server and review posts before publishing. |
 | [Taskhold](https://github.com/gettaskhold/taskhold-plugin) | Share a live task board and answer questions from Codex. | Connect the hosted MCP server with OAuth. A subscription is required after the trial. |
 | [Tree Ring Memory Framework](https://github.com/TerminallyLazy/Tree-Ring-Memory) | Store, search and consolidate agent memories locally. | Use the Rust CLI with SQLite. Review the optional session hooks before enabling them. |
+| [VergabeMeister](https://github.com/krautdawg/vergabemeister-plugin) | Find German and EU public tenders and keep the bid's requirements, deadlines and forms. | Connect the hosted MCP server with OAuth (free plan, paid from 49 € a month net). Case data and uploads are stored in Germany, and tools can change or delete case data and email you and your organization. |
 | [YYLO](https://github.com/yylo-dev/yylo) | Run coding agents in separate Git worktrees. | The Codex backend defaults to `danger-full-access`. Use an isolated environment. |
 | [zaDojo](https://github.com/zaDojo/seo-geo-mcp) | Audit SEO, track rankings and monitor AI search visibility. | Sign in to the hosted MCP server. Some research and tracking tools use paid credits. |
 
