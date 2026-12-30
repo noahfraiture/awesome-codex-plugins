@@ -31,6 +31,7 @@ These are third-party projects. Review the source, permissions and data handling
 | [Codex Tasklist](https://github.com/martinille/codex-tasklist) | Queue requests and monitor them in a terminal panel. | Install the plugin, review its hooks and configure the terminal launcher. |
 | [codex-patch-overlay](https://github.com/salty-flower/codex-patch-overlay) | Try community patches to the Codex CLI. | Use the Nix overlay or verify the third-party release binary against its checksum. |
 | [codex-profiles](https://github.com/Ducksss/codex-profiles) | Switch between Codex CLI and desktop accounts. | Use a separate `CODEX_HOME` for each profile and protect its credentials. |
+| [CoinPaprika Skills](https://github.com/coinpaprika/skills) | Query crypto prices, exchanges, DEX pools and candles. | Installs two skills and two hosted MCP servers. Most tools work without a key. Some need a paid plan. |
 | [Datacircle](https://datacircle.dev) | Compare API providers, pricing and benchmarks. | Connect the public MCP server without a key. Queries are logged for 30 days. |
 | [emet](https://github.com/endgegnerbert-tech/emet) | Research the web and return cited answers. | Connect the MCP server. To disable default telemetry, set `EMET_TELEMETRY_DISABLED=1`. |
 | [Eventtia MCP](https://github.com/Eventtia/connect-mcp-server) | Manage events, attendees, registrations and payments. | Connect via OAuth with a limited Eventtia role. Tools can modify and delete records. |
