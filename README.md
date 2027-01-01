@@ -56,6 +56,7 @@ These are third-party projects. Review the source, permissions and data handling
 | [Tree Ring Memory Framework](https://github.com/TerminallyLazy/Tree-Ring-Memory) | Store, search and consolidate agent memories locally. | Use the Rust CLI with SQLite. Review the optional session hooks before enabling them. |
 | [YYLO](https://github.com/yylo-dev/yylo) | Run coding agents in separate Git worktrees. | The Codex backend defaults to `danger-full-access`. Use an isolated environment. |
 | [zaDojo](https://github.com/zaDojo/seo-geo-mcp) | Audit SEO, track rankings and monitor AI search visibility. | Sign in to the hosted MCP server. Some research and tracking tools use paid credits. |
+| SendForMe | SendForMe lets your AI agent mail real paper letters: it writes the letter or takes your PDF, and SendForMe prints it, mails it by USPS First-Class or Certified Mail, and tracks it. Ask Claude, ChatGPT, Codex or Cursor, see the exact proof and price first (sendforme.co). Paid service, $2.49 per letter; follow the repository's Codex setup guide. | <https://github.com/sendforme-co/sendforme> |
 
 ---
 
